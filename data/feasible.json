@@ -1,0 +1,31 @@
+{
+  "days": ["Mon", "Tue", "Wed", "Thu", "Fri"],
+  "slots": [1, 2, 3, 4, 5, 6],
+  "rooms": [
+    {"id": "R1", "capacity": 50, "type": "lecture"},
+    {"id": "R2", "capacity": 40, "type": "lecture"},
+    {"id": "R3", "capacity": 60, "type": "lecture"},
+    {"id": "L1", "capacity": 50, "type": "lab"}
+  ],
+  "teachers": [
+    {"id": "T1", "days": ["Mon", "Tue", "Wed", "Thu"], "slots": [1, 2, 3, 4, 5], "avoid": [1]},
+    {"id": "T2", "days": ["Mon", "Wed", "Fri"], "slots": [1, 2, 3, 4], "avoid": [4]},
+    {"id": "T3", "days": ["Tue", "Thu"], "slots": [2, 3, 4, 5, 6], "avoid": [6]},
+    {"id": "T4", "days": ["Mon", "Tue", "Wed", "Thu", "Fri"], "slots": [1, 2, 3, 4, 5, 6], "avoid": [1, 6]}
+  ],
+  "sections": [
+    {"id": "A", "size": 45},
+    {"id": "B", "size": 38},
+    {"id": "C", "size": 35}
+  ],
+  "courses": [
+    {"id": "PF-A", "teacher": "T1", "section": "A", "sessions": 2, "type": "lecture"},
+    {"id": "PFL-A", "teacher": "T1", "section": "A", "sessions": 1, "type": "lab"},
+    {"id": "CAL-A", "teacher": "T2", "section": "A", "sessions": 2, "type": "lecture"},
+    {"id": "PF-B", "teacher": "T1", "section": "B", "sessions": 2, "type": "lecture"},
+    {"id": "ENG-B", "teacher": "T3", "section": "B", "sessions": 2, "type": "lecture"},
+    {"id": "CAL-C", "teacher": "T2", "section": "C", "sessions": 2, "type": "lecture"},
+    {"id": "PHY-C", "teacher": "T4", "section": "C", "sessions": 2, "type": "lecture"},
+    {"id": "PHYL-C", "teacher": "T4", "section": "C", "sessions": 1, "type": "lab"}
+  ]
+}
