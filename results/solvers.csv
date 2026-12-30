@@ -1,0 +1,13 @@
+dataset,method,placed,required,penalty,ms
+feasible,greedy,14,14,16,3.06
+feasible,csp,14,14,18,0.94
+feasible,csp+hill,14,14,0,20.41
+feasible,ortools,14,14,0,75.0
+tight,greedy,1,2,n/a,0.11
+tight,csp,2,2,0,0.02
+tight,csp+hill,2,2,0,0.03
+tight,ortools,2,2,0,10.43
+impossible,greedy,11,14,n/a,5.05
+impossible,csp,0,14,n/a,0.61
+impossible,csp+hill,0,14,n/a,0.53
+impossible,ortools,0,14,n/a,15.81

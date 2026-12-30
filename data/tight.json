@@ -1,0 +1,14 @@
+{
+  "days": ["Mon"],
+  "slots": [1, 2],
+  "rooms": [{"id": "R1", "capacity": 50, "type": "lecture"}],
+  "teachers": [
+    {"id": "T1", "days": ["Mon"], "slots": [1, 2], "avoid": []},
+    {"id": "T2", "days": ["Mon"], "slots": [1], "avoid": []}
+  ],
+  "sections": [{"id": "A", "size": 30}, {"id": "B", "size": 30}],
+  "courses": [
+    {"id": "FLEX", "teacher": "T1", "section": "A", "sessions": 1, "type": "lecture"},
+    {"id": "FIXED", "teacher": "T2", "section": "B", "sessions": 1, "type": "lecture"}
+  ]
+}

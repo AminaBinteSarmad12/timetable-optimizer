@@ -1,0 +1,7 @@
+disruption,method,classes_moved,penalty,ms
+room R1,a_star,9,16,5.48
+room R1,greedy_rebuild,14,16,2.15
+room R2,a_star,1,3,1.04
+room R2,greedy_rebuild,12,16,1.68
+teacher T1 Mon,a_star,2,7,1.37
+teacher T1 Mon,greedy_rebuild,12,21,2.42
