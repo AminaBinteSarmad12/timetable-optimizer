@@ -3,8 +3,13 @@ import sys
 
 
 def load(path):
-    with open(path) as f:
-        data = json.load(f)
+    try:
+        with open(path) as f:
+            data = json.load(f)
+    except FileNotFoundError:
+        raise ValueError(f"Data file not found: {path}")
+    except json.JSONDecodeError as e:
+        raise ValueError(f"Invalid JSON in {path}, line {e.lineno}")
 
     # Turn each list into a dictionary so we can look items up by id
     for key in ["rooms", "teachers", "sections", "courses"]:
