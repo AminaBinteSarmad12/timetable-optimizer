@@ -58,3 +58,7 @@ Python 3, OR-Tools, unittest.
 - A* minimises moved classes, not the penalty.
 - Hill climbing can stop at a local optimum.
 - Calendar export covers one fixed week.
+
+## Tools explored beyond class
+- **OR-Tools CP-SAT:** reached penalty 0, but adds a dependency, is harder to explain and was slower here than hill climbing. See `src/ortools_solver.py`.
+- **iCalendar export:** creates `.ics` files, but covers only one fixed week with fixed slot times. See `src/export_ics.py`.
