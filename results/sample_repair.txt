@@ -1,0 +1,5 @@
+PF-B : Mon 3 R2 -> Mon 1 R3
+Classes moved: 1
+Penalty: 0 -> 3
+Rule violations: 0
+States expanded: 1

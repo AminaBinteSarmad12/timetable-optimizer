@@ -1,0 +1,16 @@
+Mon 1 L1 PFL-A
+Mon 2 R1 CAL-A
+Mon 3 R1 CAL-A
+Mon 2 L1 PHYL-C
+Tue 2 R1 ENG-B
+Tue 3 R1 ENG-B
+Mon 1 R1 CAL-C
+Mon 4 R1 CAL-C
+Mon 4 R3 PF-A
+Mon 5 R1 PF-A
+Mon 2 R2 PF-B
+Mon 3 R2 PF-B
+Mon 3 R3 PHY-C
+Mon 5 R2 PHY-C
+Placed: 14
+Choices tried: 14
